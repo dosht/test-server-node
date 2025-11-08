@@ -1,0 +1,16 @@
+{
+  "name": "test-server-node",
+  "version": "1.0.0",
+  "description": "Node server that logs headers and saves JSON payloads",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
